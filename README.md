@@ -4,7 +4,7 @@
 
 ### Aspiring Software Engineer | Java • JavaScript • SQL
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Full+Stack+Learner;Problem+Solver;" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Full+Stack+Developer;Problem+Solver;" />
 
 </div>
 
@@ -64,40 +64,21 @@ Features
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hariharan0646&show_icons=true&theme=github_dark"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariharan0646&layout=compact&theme=github_dark"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Hariharan0646&theme=github-dark-blue"/>
-
-</p>
-
----
-
-
 ## 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/Hariharan0646">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://linkedin.com/in/hariharan4">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
+  <a href="https://github.com/Hariharan0646" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="50" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/hariharan4" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="50" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:hariharan20125747@gmail.com">
+    <img src="https://img.icons8.com/color/96/gmail-new.png" alt="Email" width="50" />
+  </a>
 </p>
-
-- 📧 **Email:** hariharan20125747@gmail.com
 
 ---
 
