@@ -4,7 +4,7 @@
 
 ### Aspiring Software Engineer | Java • JavaScript • SQL
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Software+Developer;Java+Developer;Full+Stack+Learner;Problem+Solver;Building+Projects+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Full+Stack+Learner;Problem+Solver;" />
 
 </div>
 
@@ -12,10 +12,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science & Engineering at **NMV University**
-- 📈 Current CGPA **9.2**
 - 💻 Passionate about Web Development and Software Engineering
-- 🌱 Currently learning Backend Development & AI
 - 🚀 Interested in building scalable and impactful applications
 
 ---
@@ -105,9 +102,3 @@ Features
 ---
 
 <div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-> **"Consistency, Curiosity, and Continuous Learning drive my journey toward becoming a better Software Engineer."**
-
-</div>
