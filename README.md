@@ -2,7 +2,7 @@
 
 # Hi, I'm Hariharan 👋
 
-### Aspiring Software Engineer | Java • JavaScript • SQL
+### Aspiring Software Engineer | Java • JavaScript
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Full+Stack+Developer;Problem+Solver;" />
 
